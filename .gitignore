@@ -1,0 +1,34 @@
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Dependencies
+frontend/node_modules/
+backend/vendor/
+
+# Frontend build and test artifacts
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+
+# Backend runtime artifacts
+backend/storage/logs/*.log
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/*
+!backend/storage/framework/cache/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/framework/testing/*
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
